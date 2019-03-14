@@ -1,0 +1,33 @@
+Testing
+=======
+
+The pysteps distribution includes a small test suite for some of the modules.
+To run the tests the `pytest <https://docs.pytest.org>`_ package is needed. 
+To install it, in a terminal run::
+```bash
+   pip install pytest
+```
+
+Installation tests
+------------------
+
+After installation, you can launch the test suite from any directory by
+running::
+```bash
+   pytest --pyargs pysteps
+```
+
+Source code tests
+-----------------
+
+The source code can be tested in-place using the **pytest** command on the root
+of the pysteps source directory. E.g.::
+```bash
+    pytest -v --tb=line
+```
+
+For developers, if you want to test your working copy of the pysteps library, you need to compile the pysteps extensions in-place before running the tests.
+From the root pysteps folder run:
+```bash
+    python setup.py build_ext -i
+```

@@ -8,8 +8,10 @@ To install it, in a terminal run::
    pip install pytest
 ```
 
-Installation tests
-------------------
+Test installation
+-----------------
+
+**This requires the pysteps-data archive downloaded and the pystepsrc configured to load the data from those folders.**
 
 After installation, you can launch the test suite from any directory by
 running::

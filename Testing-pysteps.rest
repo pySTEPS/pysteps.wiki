@@ -1,6 +1,6 @@
 Testing
 =======
 
-For to most up-to-date instrucctions to test pysteps, look at the official documentation: `pysteps testing`__.
+For to most up-to-date instructions to test pysteps, look at the official documentation: `pysteps testing`__.
 
 __ https://pysteps.readthedocs.io/en/latest/developer_guide/test_pysteps.html
